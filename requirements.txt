@@ -1,0 +1,7 @@
+flask
+pyspark
+scikit-learn
+pandas
+numpy
+kafka-python
+matplotlib

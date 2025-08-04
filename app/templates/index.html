@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Yield Prediction</title>
+</head>
+<body>
+    <h2>🌱 Crop Yield Prediction Dashboard</h2>
+    <form method="post">
+        N: <input type="number" name="N" step="0.01" required><br>
+        P: <input type="number" name="P" step="0.01" required><br>
+        K: <input type="number" name="K" step="0.01" required><br>
+        pH: <input type="number" name="pH" step="0.01" required><br>
+        Moisture: <input type="number" name="moisture" step="0.01" required><br>
+        Temperature: <input type="number" name="temperature" step="0.01" required><br>
+        Rainfall: <input type="number" name="rainfall" step="0.01" required><br>
+        Humidity: <input type="number" name="humidity" step="0.01" required><br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h3>✅ Predicted Yield: {{ prediction }} tons/ha</h3>
+    {% endif %}
+</body>
+</html>
